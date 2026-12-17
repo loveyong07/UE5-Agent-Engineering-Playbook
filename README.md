@@ -2,6 +2,36 @@
 
 **A verified, evidence-driven knowledge base for AI agents working with Unreal Engine, Blender, FBX, and automated 3D content pipelines.**
 
+## Project Overview
+
+UE5 Agent Engineering Playbook is an open, continuously maintained engineering knowledge base for developers and AI agents working with Unreal Engine 5 content creation and automation.
+
+The repository turns real technical investigations into structured, searchable case studies. Instead of recording only an error message and a guessed fix, each case documents the exact environment, workflow, observed behavior, investigation, verification evidence, and the limits of what has actually been tested.
+
+Its initial focus is the practical toolchain around **Unreal Engine 5, Blender, FBX, Blueprint assembly, coordinate transforms, and editor automation**. Topics include importer-route differences, Python API discovery, component Mobility and attachment behavior, coordinate-basis conversion, unit-scale placement, mesh-local versus component transforms, and geometry validation.
+
+### Why this project exists
+
+AI agents can accelerate complex 3D workflows, but they can also waste time rediscovering undocumented-in-context behavior, confusing similar importer paths, assuming APIs exist, or applying mathematically plausible fixes that have not been tested in the Editor. This playbook aims to reduce repeated investigation by preserving reproducible engineering knowledge in a format that both people and agents can search and use.
+
+### What each case should provide
+
+- **Context:** engine version, changelist, toolchain, importer route, and relevant settings.
+- **Diagnosis:** symptoms, reproduction conditions, investigation, and root-cause assessment.
+- **Actionable findings:** verified workarounds, safe procedures, or a clearly stated unresolved result.
+- **Evidence:** measurements, before/after comparisons, logs, hashes, and sample counts where available.
+- **Boundaries:** known limitations and behavior that remains untested.
+
+### Who should use it
+
+- **AI agents and agent builders** looking for prior cases before attempting an unfamiliar UE5 workflow.
+- **Technical artists and developers** diagnosing Blender–FBX–Unreal integration issues.
+- **Pipeline engineers** building safer import, validation, and editor-automation processes.
+- **Contributors** who want to turn a difficult debugging session into reusable engineering knowledge.
+
+This is a growing, version-scoped playbook—not an official Epic Games issue tracker and not a claim that every recorded problem is globally unknown. A result is only valid for the exact test scope stated in its case report. Editor-level success must not be treated as proof of runtime, Cook, Package, or production readiness.
+
+
 This repository collects engineering cases that were observed and tested in real editor workflows. Each case records the environment, symptoms, reproduction context, investigation, workaround or current finding, verification scope, and known limitations.
 
 The goal is simple:
