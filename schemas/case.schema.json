@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/ue5-agent-engineering-playbook/case.schema.json",
+  "title": "UE5 Agent Engineering Playbook Case",
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "category",
+    "status",
+    "environment",
+    "summary",
+    "verification_scope",
+    "limitations"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Z0-9]+(?:-[A-Z0-9]+)+$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 8
+    },
+    "category": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "evidence_pending",
+        "observed_unresolved",
+        "reproduced",
+        "verified_with_limitations",
+        "resolved_upstream",
+        "superseded"
+      ]
+    },
+    "environment": {
+      "type": "object"
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 20
+    },
+    "verification_scope": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "public_references": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uri"
+      }
+    }
+  },
+  "additionalProperties": false
+}

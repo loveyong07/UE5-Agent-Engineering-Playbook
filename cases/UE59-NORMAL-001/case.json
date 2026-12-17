@@ -1,0 +1,32 @@
+{
+  "id": "UE59-NORMAL-001",
+  "title": "Preserving FBX source normals while recomputing tangents in UE 5.9",
+  "category": [
+    "unreal-engine",
+    "fbx",
+    "normals",
+    "tangents",
+    "mikktspace"
+  ],
+  "status": "verified_with_limitations",
+  "environment": {
+    "unreal_engine": "5.9.0",
+    "changelist": "61469031",
+    "import_path": "Legacy FBX Scene Import",
+    "sample_count": 1
+  },
+  "summary": "The legacy importer defaulted to Compute Normals. Selecting Import Normals preserved the source face-corner normals while UE recomputed tangents using MikkTSpace. The source tangent preservation path was not tested.",
+  "verification_scope": [
+    "Normal import option readback",
+    "219 face-corner normal readback",
+    "Angular comparison"
+  ],
+  "limitations": [
+    "Single sample.",
+    "Source tangents were not validated as preserved.",
+    "No material or shading-quality certification across multiple assets."
+  ],
+  "public_references": [
+    "https://dev.epicgames.com/documentation/en-us/unreal-engine/fbx-import-options-reference-in-unreal-engine"
+  ]
+}

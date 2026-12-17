@@ -1,0 +1,37 @@
+{
+  "id": "UE59-BP-001",
+  "title": "Static child components fail to attach under a Movable root in an imported Blueprint",
+  "category": [
+    "unreal-engine",
+    "blueprint",
+    "component-mobility",
+    "attachment",
+    "fbx-scene-import"
+  ],
+  "status": "verified_with_limitations",
+  "environment": {
+    "unreal_engine": "5.9.0",
+    "changelist": "61469031",
+    "import_path": "Legacy FBX Scene Import",
+    "sample_count": 1
+  },
+  "summary": "The imported Blueprint SCS showed the expected parent hierarchy, but the instantiated Actor had six direct static child components with no actual Attach Parent under a Movable DefaultSceneRoot. A derived Blueprint that changed only the root Mobility to Static passed editor attachment and cold save/reopen checks.",
+  "verification_scope": [
+    "Blueprint SCS comparison",
+    "Actor instance attachment",
+    "Mobility inspection",
+    "Transform comparison",
+    "Editor save/reopen",
+    "Cold reopen in a second Editor process"
+  ],
+  "limitations": [
+    "Single imported Blueprint sample.",
+    "No PIE or runtime movement/rotation test.",
+    "No Cook, Package, Build, or Reimport test.",
+    "Does not prove all Static-under-Movable attachment combinations behave identically."
+  ],
+  "public_references": [
+    "https://issues.unrealengine.com/issue/UE-108133",
+    "https://dev.epicgames.com/documentation/en-us/unreal-engine/scripting-and-automating-the-unreal-editor"
+  ]
+}

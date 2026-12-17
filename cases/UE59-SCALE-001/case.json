@@ -1,0 +1,31 @@
+{
+  "id": "UE59-SCALE-001",
+  "title": "Mesh-local bounds and Blueprint component scale can produce different final dimensions",
+  "category": [
+    "unreal-engine",
+    "fbx",
+    "units",
+    "static-mesh",
+    "transforms"
+  ],
+  "status": "verified_with_limitations",
+  "environment": {
+    "unreal_engine": "5.9.0",
+    "changelist": "61469031",
+    "sample_count": 1
+  },
+  "summary": "The tested ruler Static Mesh had 1×1×1 UE-unit local bounds, while its Blueprint component carried a scale of 100, producing an assembled world dimension of approximately 100×100×100 cm.",
+  "verification_scope": [
+    "Mesh bounds inspection",
+    "Component transform inspection",
+    "Blueprint assembled ruler dimensions"
+  ],
+  "limitations": [
+    "Single sample and one imported Blueprint assembly.",
+    "A bare Static Mesh placement was not certified as a reusable production asset.",
+    "Other importer settings and meshes may use different scale distributions."
+  ],
+  "public_references": [
+    "https://dev.epicgames.com/documentation/en-us/unreal-engine/fbx-import-options-reference-in-unreal-engine"
+  ]
+}

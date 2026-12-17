@@ -1,0 +1,31 @@
+{
+  "id": "UE59-FBX-001",
+  "title": "Distinguishing Interchange and legacy FBX Scene Import routes in UE 5.9",
+  "category": [
+    "unreal-engine",
+    "fbx",
+    "interchange",
+    "import-pipeline"
+  ],
+  "status": "verified_with_limitations",
+  "environment": {
+    "unreal_engine": "5.9.0",
+    "changelist": "61469031",
+    "sample_count": 1
+  },
+  "summary": "A controlled route check showed that with the FBX Interchange To-Level feature flag disabled while FBX Interchange support remained enabled, the standard Import Into Level workflow opened the legacy FBX Scene Import dialog. A later single-sample import invoked FbxSceneImportFactory.",
+  "verification_scope": [
+    "Import route selection",
+    "Importer identity",
+    "Single-sample legacy FBX Scene Import"
+  ],
+  "limitations": [
+    "Version-specific behavior.",
+    "No claim about later UE versions.",
+    "No batch-import validation.",
+    "The B2 route-selection test itself was canceled before importing; the later PH01 test supplied the actual single-sample import evidence."
+  ],
+  "public_references": [
+    "https://dev.epicgames.com/documentation/en-us/unreal-engine/importing-assets-using-interchange-in-unreal-engine"
+  ]
+}

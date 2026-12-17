@@ -48,12 +48,13 @@ Use the case index to find similar issues, then follow the reproduction and veri
 | [UE59-BP-001](cases/UE59-BP-001/README.md) | Blueprint / Component Mobility / Attachment | Verified with limitations |
 | [UE59-FBX-001](cases/UE59-FBX-001/README.md) | Interchange vs. legacy FBX Scene Import | Verified with limitations |
 | [UE59-COORD-001](cases/UE59-COORD-001/README.md) | Blender–FBX–UE coordinate basis | Verified with limitations |
+| [UE59-COORD-002](cases/UE59-COORD-002/README.md) | Static-root Blueprint Yaw 180° world adapter | Verified with limitations |
 | [UE59-SCALE-001](cases/UE59-SCALE-001/README.md) | Mesh-local scale vs. component scale | Verified with limitations |
 | [UE59-NORMAL-001](cases/UE59-NORMAL-001/README.md) | FBX normals and tangent generation | Verified with limitations |
 | [UE59-FBX-002](cases/UE59-FBX-002/README.md) | Scene import options vs. asset metadata | Observed, unresolved |
 | [UE59-GEO-001](cases/UE59-GEO-001/README.md) | Geometry comparison metric semantics | Verified with limitations |
 
-The initial cases are based on a single UE 5.9.0 environment and a small number of controlled samples. They should not be generalized to other engine versions without revalidation.
+The initial cases are based on a single UE 5.9.0 environment and a small number of controlled samples. UE59-COORD-002 records a single-sample Editor-level static placement test; it does not establish runtime, Cook, Package, or production compatibility. Do not generalize these findings to other engine versions without revalidation.
 
 ## Evidence and claim policy
 

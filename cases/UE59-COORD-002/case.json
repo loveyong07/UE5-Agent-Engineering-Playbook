@@ -1,0 +1,41 @@
+{
+  "id": "UE59-COORD-002",
+  "title": "Static-root Blueprint outer Yaw 180 degree world adapter",
+  "category": [
+    "unreal-engine",
+    "blueprint",
+    "coordinate-systems",
+    "world-transform",
+    "static-mobility"
+  ],
+  "status": "verified_with_limitations",
+  "environment": {
+    "unreal_engine": "5.9.0",
+    "changelist": "61469031",
+    "sample_count": 1,
+    "test": "OA04-C1S-STATIC-ROOT-WORLD-ADAPTER"
+  },
+  "summary": "A single-sample Editor test reused the PH01 Yaw 0 Blueprint and applied an outer Actor Yaw 180 degree transform with unit scale. The Actor, Root, and Editor pivots were verified to coincide with the FBX Scene Origin. Local component transforms and ordered mesh-local geometry were preserved, and the world result matched the C180 target within the measured tolerance.",
+  "verification_scope": [
+    "Pivot coincidence check",
+    "A/B Actor and Root transform comparison",
+    "Eight source component attachment paths",
+    "Local and world matrix comparison",
+    "Seven ordered mesh-local geometry signatures",
+    "World-vertex comparison against the C180 source mapping",
+    "219 face-corner normal rotation checks",
+    "Save and cold Editor reopen persistence"
+  ],
+  "limitations": [
+    "Single sample only.",
+    "Editor static placement only; no PIE or runtime movement/rotation test.",
+    "No native FBX ImportRotation=180 behavior was tested.",
+    "No Reimport, batch import, Cook, Package, or Build test.",
+    "Source tangent preservation was not revalidated.",
+    "The result does not determine TS01 real-world site pose or local-to-site transform Q,p.",
+    "One transient Billboard component name changed on reopen; it did not affect persistent business data. The review pack's comparison summary had a bookkeeping mismatch for this transient name."
+  ],
+  "public_references": [
+    "https://dev.epicgames.com/documentation/en-us/unreal-engine/fbx-import-options-reference-in-unreal-engine"
+  ]
+}

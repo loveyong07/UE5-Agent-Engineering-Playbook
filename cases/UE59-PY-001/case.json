@@ -1,0 +1,30 @@
+{
+  "id": "UE59-PY-001",
+  "title": "Root Component API discovery in the UE 5.9 Python editor environment",
+  "category": [
+    "unreal-engine",
+    "python-api",
+    "editor-scripting"
+  ],
+  "status": "evidence_pending",
+  "environment": {
+    "unreal_engine": "5.9.0",
+    "changelist": "61469031",
+    "python_runtime": "Not captured in the publishable case summary"
+  },
+  "summary": "A direct attempt to call get_root_component() raised AttributeError in the tested editor context. A later read-only audit obtained the same DefaultSceneRoot through two property-access paths, but the exact expressions still need to be extracted from the original audit evidence.",
+  "verification_scope": [
+    "Editor Python API discovery",
+    "Read-only Root Component identification"
+  ],
+  "limitations": [
+    "Exact successful property expressions are not yet included.",
+    "No generic code snippet is published.",
+    "This does not prove that the underlying engine capability is absent.",
+    "The result is specific to the tested UE 5.9 editor environment."
+  ],
+  "public_references": [
+    "https://dev.epicgames.com/documentation/en-us/unreal-engine/scripting-the-unreal-editor-using-python",
+    "https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "UE59-GEO-001",
+  "title": "Hausdorff distance and paired-vertex maximum are not interchangeable",
+  "category": [
+    "geometry-validation",
+    "mesh-comparison",
+    "metrics"
+  ],
+  "status": "verified_with_limitations",
+  "environment": {
+    "unreal_engine": "5.9.0",
+    "changelist": "61469031",
+    "sample_count": 1
+  },
+  "summary": "Two geometry comparison reports produced different maximum distances because one used bidirectional point-set Hausdorff distance and the other used same-source-vertex correspondence. The values are not contradictory because they measure different relationships.",
+  "verification_scope": [
+    "Metric definition review",
+    "Report consistency check"
+  ],
+  "limitations": [
+    "The values are specific to the tested sample.",
+    "This case explains metric semantics; it does not prescribe a universal geometry tolerance."
+  ],
+  "public_references": []
+}

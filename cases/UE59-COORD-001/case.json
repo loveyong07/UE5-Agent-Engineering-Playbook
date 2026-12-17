@@ -1,0 +1,33 @@
+{
+  "id": "UE59-COORD-001",
+  "title": "Coordinate basis mismatch across Blender, FBX, and Unreal Engine",
+  "category": [
+    "blender",
+    "fbx",
+    "unreal-engine",
+    "coordinate-systems",
+    "transforms"
+  ],
+  "status": "verified_with_limitations",
+  "environment": {
+    "unreal_engine": "5.9.0",
+    "changelist": "61469031",
+    "sample_count": 1
+  },
+  "summary": "A frozen source-to-UE coordinate contract was compared with the actual imported world basis. Yaw 0 matched C0 and failed the target contract; a historical static Yaw 180 calibration matched C180. The matrices are related by a proper 180-degree Z rotation, but the Blueprint Scene Import Yaw 180 adapter remains unverified.",
+  "verification_scope": [
+    "Matrix algebra",
+    "Basis-vector checks",
+    "Single-sample world-vertex comparison",
+    "Historical static calibration comparison"
+  ],
+  "limitations": [
+    "Historical static Yaw 180 calibration is not proof of native Blueprint Scene Import Yaw 180 support.",
+    "The candidate static-root Blueprint world adapter was not verified in this initial release.",
+    "Runtime transform behavior is unverified.",
+    "The local-to-site transform still requires independent non-collinear control points and height evidence."
+  ],
+  "public_references": [
+    "https://dev.epicgames.com/documentation/en-us/unreal-engine/fbx-import-options-reference-in-unreal-engine"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "UE59-FBX-002",
+  "title": "Scene-level FBX import options differ from per-asset AssetImportData fields",
+  "category": [
+    "unreal-engine",
+    "fbx",
+    "asset-import-data",
+    "reimport"
+  ],
+  "status": "observed_unresolved",
+  "environment": {
+    "unreal_engine": "5.9.0",
+    "changelist": "61469031",
+    "import_path": "Legacy FBX Scene Import",
+    "sample_count": 1
+  },
+  "summary": "The live scene factory reported ForceFrontXAxis=True, while per-asset Static Mesh AssetImportData readback reported force_front_x_axis=False and convert_scene_unit=False. The semantic relationship between these fields and the effective scene import operation has not been established.",
+  "verification_scope": [
+    "Live scene factory option readback",
+    "Per-asset AssetImportData field readback"
+  ],
+  "limitations": [
+    "Root cause of the metadata difference is unresolved.",
+    "Single-asset Reimport behavior was not tested.",
+    "Do not infer that Reimport will preserve or reproduce the original scene import transform."
+  ],
+  "public_references": [
+    "https://dev.epicgames.com/documentation/en-us/unreal-engine/fbx-import-options-reference-in-unreal-engine"
+  ]
+}
